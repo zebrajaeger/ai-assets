@@ -1,0 +1,11 @@
+.pio/
+logs/
+.vscode/
+.idea/
+*.log
+log-*.txt
+monitor-*.txt
+.env
+.env.*
+!.env.example
+include/secrets.h

@@ -4,7 +4,7 @@ Wiederverwendbare MCP-Integrationen, Plugins, Commands, Skills,
 Agentendefinitionen, Prompts und Vorlagen für **OpenCode**, **Codex** und
 **Claude Code**.
 
-[English documentation](README_EN.md)
+[English documentation](README.md)
 
 ## Organisation
 
@@ -18,7 +18,7 @@ Agentenstrukturen verteilt zu sein.
 ├── AGENTS.md
 ├── LICENSE
 ├── README_DE.md
-├── README_EN.md
+├── README.md
 ├── mcp/
 │   ├── agent-desktop/
 │   ├── gitnexus/
@@ -34,6 +34,7 @@ Agentenstrukturen verteilt zu sein.
 │   ├── a-close/
 │   └── z-close/
 ├── skills/
+│   └── esp32-platformio/
 ├── agents/
 ├── prompts/
 └── templates/
@@ -73,6 +74,15 @@ Commands liegen beispielsweise in `commands/a-close/a-close.md`, Skills in
 Ressourcen bleiben beim jeweiligen Asset.
 
 ## Verwendung
+
+### Verfügbarer Skill
+
+[ESP32 PlatformIO](skills/esp32-platformio/README.md) erstellt ein Arduino-Projekt
+für DOIT ESP32 DevKit V1 mit zweisprachigen READMEs, schnellem Upload, farbigem
+Monitor mit Zeitstempeln und Exception-Decoder. Installation und Aufruf für
+OpenCode, Codex und Claude Code stehen in der Skill-Anleitung.
+
+### Allgemeiner Ablauf
 
 1. Tool oder Asset in der passenden Kategorie auswählen.
 2. Anleitung, Voraussetzungen, Berechtigungen und Unterstützung für den

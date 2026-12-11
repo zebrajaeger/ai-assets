@@ -13,7 +13,8 @@ application or an automatically installed agent configuration.
 - `agents/`: specialized agent definitions.
 - `prompts/`: reusable prompts and task descriptions.
 - `templates/`: starting points for new assets.
-- `README_DE.md` and `README_EN.md`: equivalent German and English documentation.
+- `README.md`: English entry point displayed on GitHub.
+- `README_DE.md`: equivalent German documentation; keep both READMEs in sync.
 - `LICENSE`: MIT license for this repository.
 
 ## Adding or changing assets

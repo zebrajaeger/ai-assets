@@ -16,7 +16,7 @@ agents live together there rather than in separate agent hierarchies.
 ├── AGENTS.md
 ├── LICENSE
 ├── README_DE.md
-├── README_EN.md
+├── README.md
 ├── mcp/
 │   ├── agent-desktop/
 │   ├── gitnexus/
@@ -32,6 +32,7 @@ agents live together there rather than in separate agent hierarchies.
 │   ├── a-close/
 │   └── z-close/
 ├── skills/
+│   └── esp32-platformio/
 ├── agents/
 ├── prompts/
 └── templates/
@@ -70,6 +71,15 @@ Commands live in paths such as `commands/a-close/a-close.md`, and skills in
 and resources alongside the respective asset.
 
 ## Usage
+
+### Available skill
+
+[ESP32 PlatformIO](skills/esp32-platformio/README.md) creates an Arduino project
+for DOIT ESP32 DevKit V1 with bilingual READMEs, fast upload, colored monitoring
+with timestamps, and exception decoding. The skill guide documents installation
+and invocation for OpenCode, Codex, and Claude Code.
+
+### General workflow
 
 1. Select a tool or asset in the appropriate category.
 2. Review its instructions, prerequisites, permissions, and support for the
