@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "imap": {
+        "type": "local",
+        "command": ["cmd", "/c", "npx", "-y", "imap-mcp-server"],
+        "environment": {
+          "IMAP_MCP_READ_ONLY": "true"
+        }
+      }
+    }
+  }
+}

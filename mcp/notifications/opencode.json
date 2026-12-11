@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "servers": {
+      "notifications": {
+        "type": "local",
+        "command": ["npx", "-y", "@topvisor/mcp-notifications@latest"],
+        "disabled": false
+      }
+    }
+  }
+}
